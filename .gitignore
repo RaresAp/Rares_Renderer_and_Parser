@@ -1,0 +1,33 @@
+# Build output
+build/
+build-*/
+cmake-build-*/
+out/
+CMakeUserPresets.json
+compile_commands.json
+CMakeSettings.json
+
+# Object files / binaries
+*.o
+*.a
+*.lib
+*.exe
+*.out
+
+# Rendered images (keep the ones you deliberately place in docs/)
+*.ppm
+*.bmp
+!docs/**
+!assets/**
+
+# IDE / editor
+.vscode/
+.idea/
+.vs/
+*.swp
+*~
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
